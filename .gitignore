@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试产生的临时图像（体积大，不需要版本控制）
+test_result_*.png
+test_llama.jpg
+lena.jpg
+border_matting_test.png
+grabcut_result_*.png
+grabcut_matted_*.png
+grabcut_mask.png
+grabcut_alpha.png
+lena_matted.png
+lena_alpha.png
+demo_*.png
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
