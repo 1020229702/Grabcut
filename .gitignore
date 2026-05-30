@@ -22,6 +22,7 @@ env/
 *.swo
 
 # 测试产生的临时图像（体积大，不需要版本控制）
+# sample.png 是示例图像，保留
 test_result_*.png
 test_llama.jpg
 lena.jpg
